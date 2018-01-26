@@ -12,7 +12,7 @@ Step 2: After button click, based on the given city and state name weather detai
 Step 3: Css is applied for the output
 ![](https://github.com/khemasree/ICP2-Weather-Application/blob/master/css.PNG) 
 
-Step 3: The retrieved output is displayed on to the screen
+Step 4: The retrieved output is binded to the output screen
 
 ![](https://github.com/khemasree/ICP2-Weather-Application/blob/master/Weather%20details.PNG) 
 
