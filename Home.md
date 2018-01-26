@@ -2,7 +2,6 @@ ICP2- Create single page application using Bootstrap for displaying weather deta
 
 Member 1 Name: Sai Priyanka Gurajada
 Member 1 Id:8
-Member 1 wiki link:
 Member 2 Name: Hemasree Koganti
 Member 2 Id: 11
 
